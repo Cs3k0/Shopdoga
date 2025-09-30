@@ -1,0 +1,25 @@
+﻿<Window x:Class="Shopdoga.UjRendelesAblak"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Új Rendelés" Height="450" Width="800">
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Vásárló"/>
+            <ComboBox x:Name="comboCustomer" DisplayMemberPath="Name" SelectedValuePath="Id" />
+
+            <TextBlock Text="Termék neve" />
+            <TextBox x:Name="productBox" />
+
+            <TextBlock Text="Mennyiség"/>
+            <TextBox x:Name="quantityBox" />
+
+            <TextBlock Text="Dátum" />
+            <DatePicker x:Name="datePick" />
+
+            <TextBlock Text="Kiszállítva?" />
+            <CheckBox x:Name="kiszallitva"/>
+
+            <Button Content="Mentés" Click="Button_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

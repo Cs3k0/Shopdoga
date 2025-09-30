@@ -1,0 +1,26 @@
+﻿<Window x:Class="Shopdoga.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Shopdoga"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Button Content="Új Rendelés" Width="150" Height="30" HorizontalAlignment="Left" Click="OpenButton_Click"/>
+
+        <DataGrid x:Name="dataGridProjektek"
+            Grid.Row="1"
+             AutoGenerateColumns="True"
+             IsReadOnly="True"
+            CanUserAddRows="False"
+            SelectionMode="Single"
+            SelectionUnit="FullRow"
+            Margin="0,10,0,0"
+            ColumnWidth="*"/>
+    </Grid>
+</Window>
